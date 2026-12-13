@@ -1,29 +1,207 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sol Amado</title>
-</head>
-<body>
-    <header>
-        <h1>SOL AMADO - Fiambreria</h1>
-        <p>Donde puedes encontrar los mejores precios, las mejores marcas y la mejor atencion.</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sol Amado - Fiambreria | Inicio</title>
+    <link rel="stylesheet" href="./styles/styles.css" />
+  </head>
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Inicio</a></li>
-                <li><a href="..\mi-primer-pagina\pages\pagina1.html">Quienes somos</a></li>
-                <li><a href="..\mi-primer-pagina\pages\pagina2.html">Nuestros productos</a></li>
-                <li><a href="..\mi-primer-pagina\pages\pagina3.html">Nuestros precios</a></li>
-                <li><a href="..\mi-primer-pagina\pages\pagina4.html">Contactos</a></li>
-            </ul>
-        </nav>
+  <body>
+    <header>
+      <h1>SOL AMADO - Fiambreria</h1>
+      <p>
+        Donde puedes encontrar los mejores precios, las mejores marcas y la
+        mejor atencion.
+      </p>
+      <!-- Menu de navegacion en el header -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="pages/nosotros.html">Nosotros</a></li>
+          <li><a href="pages/productos.html">Productos</a></li>
+          <li><a href="pages/sucursales.html">Sucursales</a></li>
+          <li><a href="pages/contactos.html">Contactos</a></li>
+        </ul>
+      </nav>
+      <!-- Comando de busqueda de productos -->
+      <form class="search-label" action="">
+        <label for="busqueda">Buscar producto:</label>
+        <input type="search" name="" id="" />
+        <input type="submit" value="Buscar" class="botones"/>
+      </form>
     </header>
 
+    <main>
+      <!-- Bienvenida  -->
+      <section class="welcometext">
+        <h2>El sabor de siempre, al mejor precio</h2>
+        <p>
+          En Sol Amado creemos que lo bueno también puede ser accesible.
+          Seleccionamos cada producto con el mismo cuidado con el que atendemos
+          a nuestra gente: fiambres de primera calidad, quesos de verdad y
+          embutidos frescos para que tu mesa esté siempre bien servida.
+        </p>
+      </section>
+
+      <!-- Por qué elegirnos -->
+      <section>
+        <h2>¿Por qué elegirnos?</h2>
+
+        <ul>
+          <li>
+            <h3>Calidad seleccionada</h3>
+            <p>
+              Trabajamos con proveedores de confianza para que cada corte y cada
+              porción lleguen con el sabor y la frescura que merecés.
+            </p>
+          </li>
+          <li>
+            <h3>Mejores precios</h3>
+            <p>
+              Precios pensados para el día a día, porque un buen fiambre no
+              debería ser un lujo.
+            </p>
+          </li>
+          <li>
+            <h3>Atención personalizada</h3>
+            <p>
+              Te asesoramos para que encuentres justo lo que buscás, con la
+              atención de siempre.
+            </p>
+          </li>
+          <li>
+            <h3>Frescura y cortes al momento</h3>
+            <p>
+              Productos frescos y cortados en el local, listos para llevar a tu
+              casa.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Productos destacados -->
+      <section>
+        <h2>Productos destacados</h2>
+        <p>Un adelanto de todo lo que podés encontrar en el local:</p>
+
+        <ul>
+          <li>
+            <article>
+              <h3>Fiambres</h3>
+              <p>Jamón, bondiola, lomito y más, cortados al momento.</p>
+              <a href="pages/productos.html" class="botones">Ver fiambres</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Quesos</h3>
+              <p>Quesos de verdad, en hebras, cremosos y de horma.</p>
+              <a href="pages/productos.html" class="botones">Ver quesos</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Embutidos</h3>
+              <p>Salames, chorizos y morcillas de calidad para compartir.</p>
+              <a href="pages/productos.html" class="botones">Ver embutidos</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Dulces</h3>
+              <p>Aceitunas, encurtidos y conservas para completar tu mesa.</p>
+              <a href="pages/productos.html" class="botones">Ver conservas</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Picadas</h3>
+              <p>Todo lo necesario para armar la picada perfecta.</p>
+              <a href="pages/productos.html" class="botones">Ver picadas</a>
+            </article>
+          </li>
+          <li>
+            <article>
+              <h3>Combos</h3>
+              <p>Opciones prácticas y rendidoras para todos los días.</p>
+              <a href="pages/productos.html" class="botones">Ver combos</a>
+            </article>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Quiénes somos -->
+      <section>
+        <h2>Quiénes somos</h2>
+        <p>
+          Somos una fiambrería de barrio que cree en el trabajo bien hecho:
+          elegir buenos productos, atender bien a cada cliente y mantener
+          precios accesibles. Porque para nosotros, compartir un buen fiambre es
+          un placer de todos los días.
+        </p>
+        <p>
+          <a href="./pages/nosotros.html" class="botones">Conocé nuestra historia</a>
+        </p>
+      </section>
+
+      <!-- Horarios y ubicación -->
+      <section>
+        <h2>Horarios y ubicación</h2>
+        <p>Contamos con dos sucursales para que estés siempre cerca:</p>
+
+        <ul>
+          <li>
+            <h3>Sucursal Caseros</h3>
+            <p>Av. Nuestra Señora de la Merced 4721</p>
+            <p>Sucursal Caseros: Lun a Sab de 9:00 am a 9:00 pm - Don de 10:00 a
+            3:00 pm</p>
+          </li>
+          <li>
+            <h3>Sucursal Santos Lugares</h3>
+            <p>Av. Manuel Estrada 1667</p>
+            <p>Sucursal Caseros: Lun a Sab de 9:00 am a 9:00 pm - Don de 10:00 a
+            3:00 pm</p>
+          </li>
+        </ul>
+        <h3>Teléfono / WhatsApp</h3>
+        <p><a href="tel:+540000000000" class="botones">112233445566</a></p>
+
+        <h3>Medios de pago</h3>
+        <p>
+          Puedes pagar con los metodos de pagos tradicionales, efectivo, mercado pago, tarjetas, etc.
+        </p>
+      </section>
+
+      <section>
+        <h2>¿Hacemos tu pedido?</h2>
+        <p>
+          Escribinos o acercate al local: te esperamos con lo mejor de la
+          fiambrería.
+        </p>
+        <p>
+          <a href="https://wa.me/540000000000" class="botones">Pedir por WhatsApp</a>
+          <a href="./pages/contactos.html" class="botones">Ver datos de contacto</a>
+        </p>
+      </section>
+    </main>
 
     <footer>
-        <p>&copy; 2026 - Creado con HTML5</p>
+        <h2>
+            SOL AMADO - Fiambreria
+        </h2>
+        <form class="search-label" action="">
+            <label for="newsletter">Suscribete:</label>
+            <input type="email" name="" id="newsletter">
+            <input type="submit" value="Suscribirme" class="botones">
+        </form>
+        <div>
+          <img src="" alt="">
+          <img src="" alt="">
+      </div>
+      <p>&copy; 2026 - Creado con HTML5</p>
     </footer>
-</body>
+
+  </body>
+
 </html>
